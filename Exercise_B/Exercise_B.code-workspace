@@ -1,0 +1,42 @@
+Exercise_B: MySQL Database Design and Querying
+Create Database
+CREATE DATABASE lab3_db;
+USE lab3_db;
+Create Table
+CREATE TABLE products (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    product_name VARCHAR(150) NOT NULL,
+    category VARCHAR(80),
+    price DECIMAL(10,2),
+    stock_quantity INT DEFAULT 0,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+Insert Records
+INSERT INTO products
+(product_name, category, price, stock_quantity)
+VALUES
+('Laptop', 'Electronics', 75000.00, 10),
+('Wireless Mouse', 'Electronics', 1500.00, 25),
+('Office Chair', 'Furniture', 12000.00, 8),
+('Coffee Table', 'Furniture', 8500.00, 5),
+('Notebook Pack', 'Stationery', 500.00, 100);
+Query 1: Retrieve All Products
+SELECT * FROM products;
+
+Screenshot: Insert Query 1 screenshot here.
+
+Query 2: Retrieve Products by Category
+SELECT * FROM products
+WHERE category = 'Electronics';
+
+Screenshot: Insert Query 2 screenshot here.
+
+Query 3: Sort Products by Price
+SELECT * FROM products
+ORDER BY price ASC;
+
+Screenshot: Insert Query 3 screenshot here.
+
+Conclusion
+
+This lab introduced Flutter project creation, widget modification, hot reload, and application structure. It also covered MySQL database creation, table design, data insertion, and data retrieval using SQL queries.
